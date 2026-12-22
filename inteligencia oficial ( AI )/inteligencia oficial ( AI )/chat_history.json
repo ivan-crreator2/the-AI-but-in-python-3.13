@@ -1,0 +1,338 @@
+[
+  {
+    "role": "user",
+    "content": "99-1"
+  },
+  {
+    "role": "assistant",
+    "content": "98"
+  },
+  {
+    "role": "user",
+    "content": "98+1"
+  },
+  {
+    "role": "assistant",
+    "content": "99"
+  },
+  {
+    "role": "user",
+    "content": "99*99*99"
+  },
+  {
+    "role": "assistant",
+    "content": "970299"
+  },
+  {
+    "role": "user",
+    "content": "970299*970299*970299"
+  },
+  {
+    "role": "assistant",
+    "content": "913517247483640899"
+  },
+  {
+    "role": "user",
+    "content": "913517247483640899*913517247483640899*913517247483640899*913517247483640899*913517247483640899"
+  },
+  {
+    "role": "assistant",
+    "content": "636185486063871224577278269599438356286750793148313662587196470579383532879142704680104499"
+  },
+  {
+    "role": "user",
+    "content": "636185486063871224577278269599438356286750793148313662587196470579383532879142704680104499*636185486063871224577278269599438356286750793148313662587196470579383532879142704680104499*636185486063871224577278269599438356286750793148313662587196470579383532879142704680104499*636185486063871224577278269599438356286750793148313662587196470579383532879142704680104499*636185486063871224577278269599438356286750793148313662587196470579383532879142704680104499"
+  },
+  {
+    "role": "assistant",
+    "content": "Math error: Use numbers, parentheses, and only +, -, or *, for example: 1 + 1"
+  },
+  {
+    "role": "user",
+    "content": "/quiz"
+  },
+  {
+    "role": "assistant",
+    "content": "What is 11 * 5?"
+  },
+  {
+    "role": "user",
+    "content": "55"
+  },
+  {
+    "role": "assistant",
+    "content": "Correct! Nice work."
+  },
+  {
+    "role": "user",
+    "content": "/quiz"
+  },
+  {
+    "role": "assistant",
+    "content": "What is 4 * 3?"
+  },
+  {
+    "role": "user",
+    "content": "12"
+  },
+  {
+    "role": "assistant",
+    "content": "Correct! Nice work. Easy one: what is 9 - 3?"
+  },
+  {
+    "role": "user",
+    "content": "6"
+  },
+  {
+    "role": "assistant",
+    "content": "Correct! Nice work. Easy one: what is 7 + 6?"
+  },
+  {
+    "role": "user",
+    "content": "13"
+  },
+  {
+    "role": "assistant",
+    "content": "Correct! Nice work. Easy one: what is 6 - 2?"
+  },
+  {
+    "role": "user",
+    "content": "4"
+  },
+  {
+    "role": "assistant",
+    "content": "Correct! Nice work. Easy one: what is 8 - 6?"
+  },
+  {
+    "role": "user",
+    "content": "2"
+  },
+  {
+    "role": "assistant",
+    "content": "Correct! Nice work. Easy one: what is 7 - 3?"
+  },
+  {
+    "role": "user",
+    "content": "4"
+  },
+  {
+    "role": "assistant",
+    "content": "Correct! Nice work. Easy one: what is 7 - 2?"
+  },
+  {
+    "role": "user",
+    "content": "5"
+  },
+  {
+    "role": "assistant",
+    "content": "Correct! Nice work. Easy one: what is 3 + 8?"
+  },
+  {
+    "role": "user",
+    "content": "11"
+  },
+  {
+    "role": "assistant",
+    "content": "Correct! Nice work. Easy one: what is 6 - 5?"
+  },
+  {
+    "role": "user",
+    "content": "1"
+  },
+  {
+    "role": "assistant",
+    "content": "Correct! Nice work. Easy one: what is 2 + 7?"
+  },
+  {
+    "role": "user",
+    "content": "9"
+  },
+  {
+    "role": "assistant",
+    "content": "Correct! Nice work. Easy one: what is 7 + 4?"
+  },
+  {
+    "role": "user",
+    "content": "11"
+  },
+  {
+    "role": "assistant",
+    "content": "Correct! Nice work. Easy one: what is 6 + 6?"
+  },
+  {
+    "role": "user",
+    "content": "12"
+  },
+  {
+    "role": "assistant",
+    "content": "Correct! Nice work. Easy one: what is 6 - 2?"
+  },
+  {
+    "role": "user",
+    "content": "4"
+  },
+  {
+    "role": "assistant",
+    "content": "Correct! Nice work. Easy one: what is 8 - 1?"
+  },
+  {
+    "role": "user",
+    "content": "7"
+  },
+  {
+    "role": "assistant",
+    "content": "Correct! Nice work. Easy one: what is 7 + 4?"
+  },
+  {
+    "role": "user",
+    "content": "11"
+  },
+  {
+    "role": "assistant",
+    "content": "Correct! Nice work. Easy one: what is 8 - 2?"
+  },
+  {
+    "role": "user",
+    "content": "6"
+  },
+  {
+    "role": "assistant",
+    "content": "Correct! Nice work. Easy one: what is 9 - 7?"
+  },
+  {
+    "role": "user",
+    "content": "/quiz"
+  },
+  {
+    "role": "assistant",
+    "content": "What is 5 - 3?"
+  },
+  {
+    "role": "user",
+    "content": "2"
+  },
+  {
+    "role": "assistant",
+    "content": "Correct! Nice work. What is 16 - 1?"
+  },
+  {
+    "role": "user",
+    "content": "15"
+  },
+  {
+    "role": "assistant",
+    "content": "Correct! Nice work. What is 2 * 4?"
+  },
+  {
+    "role": "user",
+    "content": "8"
+  },
+  {
+    "role": "assistant",
+    "content": "Correct! Nice work. What is 12 * 3?"
+  },
+  {
+    "role": "user",
+    "content": "/quiz"
+  },
+  {
+    "role": "assistant",
+    "content": "What is 4 + 6?"
+  },
+  {
+    "role": "user",
+    "content": "i don't know"
+  },
+  {
+    "role": "assistant",
+    "content": "That's okay. The answer is 10. What is 1 * 3?"
+  },
+  {
+    "role": "user",
+    "content": "3"
+  },
+  {
+    "role": "assistant",
+    "content": "Correct! Nice work. What is 17 - 11?"
+  },
+  {
+    "role": "user",
+    "content": "6"
+  },
+  {
+    "role": "assistant",
+    "content": "Correct! Nice work. What is 34 + 35?"
+  },
+  {
+    "role": "user",
+    "content": "69"
+  },
+  {
+    "role": "assistant",
+    "content": "Correct! Nice work. What is 5 * 11?"
+  },
+  {
+    "role": "user",
+    "content": "/quiz"
+  },
+  {
+    "role": "assistant",
+    "content": "What is 8 - 3?"
+  },
+  {
+    "role": "user",
+    "content": "/set 1000"
+  },
+  {
+    "role": "assistant",
+    "content": "Math difficulty set to 1000."
+  },
+  {
+    "role": "user",
+    "content": "i don't know"
+  },
+  {
+    "role": "assistant",
+    "content": "That's okay. The answer is 512. What is 4607 - 3939?"
+  },
+  {
+    "role": "user",
+    "content": "668"
+  },
+  {
+    "role": "assistant",
+    "content": "Correct! Nice work. What is 434 * 878?"
+  },
+  {
+    "role": "user",
+    "content": "381052"
+  },
+  {
+    "role": "assistant",
+    "content": "Correct! Nice work. What is 1836 - 824?"
+  },
+  {
+    "role": "user",
+    "content": "/set 100"
+  },
+  {
+    "role": "assistant",
+    "content": "Math difficulty set to 100."
+  },
+  {
+    "role": "user",
+    "content": "/set 1"
+  },
+  {
+    "role": "assistant",
+    "content": "Math difficulty set to 1."
+  },
+  {
+    "role": "user",
+    "content": "15"
+  },
+  {
+    "role": "assistant",
+    "content": "Correct! Nice work. What is 19 - 14?"
+  }
+]
